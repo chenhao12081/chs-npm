@@ -1,0 +1,9 @@
+# @chs-npm/cli
+
+## 0.0.2
+
+### Patch Changes
+
+- cli create 包初始化
+- Updated dependencies
+  - @chs-npm/create@0.0.2

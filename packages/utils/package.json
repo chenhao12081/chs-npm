@@ -1,0 +1,25 @@
+{
+  "name": "@chs-npm/utils",
+  "version": "1.0.0",
+  "description": "",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "type": "module",
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.23.0",
+  "dependencies": {
+    "@types/fs-extra": "^11.0.4",
+    "axios": "^1.13.2",
+    "fs-extra": "^11.3.3",
+    "npminstall": "^7.12.0",
+    "url-join": "^5.0.0"
+  }
+}
