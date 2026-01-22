@@ -1,6 +1,6 @@
 {
   "name": "@chs-npm/create",
-  "version": "0.0.2",
+  "version": "0.0.3",
   "description": "",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
@@ -14,5 +14,17 @@
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "packageManager": "pnpm@10.23.0"
+  "packageManager": "pnpm@10.23.0",
+  "dependencies": {
+    "@chs-npm/utils": "workspace:*",
+    "@inquirer/prompts": "^8.2.0",
+    "@types/fs-extra": "^11.0.4",
+    "ejs": "^4.0.1",
+    "fs-extra": "^11.3.3",
+    "glob": "^13.0.0",
+    "ora": "^9.1.0"
+  },
+  "devDependencies": {
+    "@types/ejs": "^3.1.5"
+  }
 }

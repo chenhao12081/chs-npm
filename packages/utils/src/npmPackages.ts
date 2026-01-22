@@ -47,7 +47,7 @@ class NpmPackage {
     }
 
     get npmFilePath() {
-        return path.resolve(this.storePath, `.store/${this.name.replace('/', '+')}@${this.version}/node_modules/${this.name}}`);
+        return path.resolve(this.storePath, `.store/${this.name.replace('/', '+')}@${this.version}/node_modules/${this.name}`);
     }
 
     async exists() {

@@ -5,9 +5,8 @@ import path from 'node:path';
 async function main() {
     const pkg = new NpmPackage({
         targetPath: path.join(import.meta.dirname, '/aaa'),
-        name: 'create-vite',
+        name: '@chs-npm/template-vue',
     });
-    console.log('@pkg', pkg);
     if (await pkg.exists()) {
         pkg.update();
     } else {
