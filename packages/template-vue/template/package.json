@@ -6,12 +6,20 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
+    <% if (eslint) { %>
+    "lint": "eslint .",
+    <% } %>
     "preview": "vite preview"
   },
   "dependencies": {
     "vue": "^3.5.24"
   },
   "devDependencies": {
+    <% if (eslint) { %>
+    "eslint": "^9.13.0",
+    "eslint-plugin-react-hooks": "^5.0.0",
+    "eslint-plugin-react-refresh": "^0.4.14",
+    <% } %>
     "@vitejs/plugin-vue": "^6.0.1",
     "vite": "^7.2.4"
   }

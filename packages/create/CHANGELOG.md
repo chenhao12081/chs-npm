@@ -1,5 +1,11 @@
 # @chs-npm/create
 
+## 0.1.0
+
+### Minor Changes
+
+- 去除 create 调用
+
 ## 0.0.3
 
 ### Patch Changes
