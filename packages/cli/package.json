@@ -1,11 +1,11 @@
 {
   "name": "@chs-npm/cli",
-  "version": "0.0.3",
+  "version": "0.1.0",
   "description": "",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
   "bin": {
-    "chs-cli": "node ./dist/index.js"
+    "chs-cli": "./dist/index.js"
   },
   "type": "module",
   "publishConfig": {

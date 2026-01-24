@@ -1,5 +1,11 @@
 # @chs-npm/cli
 
+## 0.1.0
+
+### Minor Changes
+
+- 修复 bin 命令错误
+
 ## 0.0.3
 
 ### Patch Changes
