@@ -1,5 +1,12 @@
 # @chs-npm/create
 
+## 0.1.1
+
+### Patch Changes
+
+- Updated dependencies
+  - @chs-npm/utils@1.1.0
+
 ## 0.1.0
 
 ### Minor Changes

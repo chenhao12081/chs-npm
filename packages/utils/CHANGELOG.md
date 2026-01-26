@@ -1,5 +1,11 @@
 # @chs-npm/utils
 
+## 1.1.0
+
+### Minor Changes
+
+- 增加 micro 方法
+
 ## 1.0.1
 
 ### Patch Changes

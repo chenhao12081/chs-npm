@@ -16,6 +16,9 @@ async function create() {
         }, {
             name: 'vue 项目',
             value: '@chs-npm/template-vue',
+        }, {
+            name: 'vue2 微应用模板',
+            value: '@chs-npm/template-vue2-micro',
         }],
     })
 
