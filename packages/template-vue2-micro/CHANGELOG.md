@@ -1,5 +1,17 @@
 # @chs-npm/template-vue2-micro
 
+## 3.3.0
+
+### Minor Changes
+
+- '标题增加 ejs'
+
+## 3.2.0
+
+### Minor Changes
+
+- '修复 ejs 变量名错误问题'
+
 ## 3.1.0
 
 ### Minor Changes

@@ -3,7 +3,7 @@ const { name } = require('./package.json');
 
 module.exports = defineConfig({
   transpileDependencies: true,
-  publicPath: "/<%= packageName %>/",
+  publicPath: '/<%= projectName %>/',
 
   configureWebpack: {
     output: {
