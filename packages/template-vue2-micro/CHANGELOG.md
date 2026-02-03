@@ -1,5 +1,17 @@
 # @chs-npm/template-vue2-micro
 
+## 3.1.0
+
+### Minor Changes
+
+- 'vue.config.js 增加 ejs 配置'
+
+## 3.0.0
+
+### Major Changes
+
+- '去除多余 ejs 引用'
+
 ## 2.2.0
 
 ### Minor Changes

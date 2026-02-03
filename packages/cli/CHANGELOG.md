@@ -1,5 +1,11 @@
 # @chs-npm/cli
 
+## 0.1.2
+
+### Patch Changes
+
+- @chs-npm/create@0.1.2
+
 ## 0.1.1
 
 ### Patch Changes

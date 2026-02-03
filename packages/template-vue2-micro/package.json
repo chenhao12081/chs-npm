@@ -1,6 +1,6 @@
 {
   "name": "@chs-npm/template-vue2-micro",
-  "version": "2.2.0",
+  "version": "3.1.0",
   "publishConfig": {
     "access": "public"
   },
